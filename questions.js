@@ -1,4 +1,4 @@
-// Generated from the Founder Pre-Cana 30-Minute Assessment workbook (Data Dictionary sheet).
+// Generated from the 30-Minute Cofounder Compatibility Assessment workbook (Data Dictionary sheet).
 // 60 statements across 12 weighted domains. Do not reorder: response codes depend on item order.
 const DOMAINS = [
   {

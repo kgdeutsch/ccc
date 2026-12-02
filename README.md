@@ -1,6 +1,6 @@
-# Founder Pre-Cana
+# Cofounder Compatibility Calculator
 
-A web version of the **Founder Pre-Cana™ 30-Minute Compatibility Assessment**: 60 statements in 12 weighted domains that help prospective startup cofounders find mismatched expectations before they commit to building together. It's named after Pre-Cana, the preparation process engaged couples complete before marriage.
+A web version of the **30-Minute Cofounder Compatibility Assessment**: 60 statements in 12 weighted domains that help prospective startup cofounders find mismatched expectations before they commit to building together.
 
 ## How it works
 

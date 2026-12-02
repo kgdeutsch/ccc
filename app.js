@@ -1,4 +1,4 @@
-/* Founder Pre-Cana — single-page app. No server: answers live in this browser's
+/* Cofounder Compatibility Calculator — single-page app. No server: answers live in this browser's
    localStorage, and founders exchange compact response codes to compare. */
 (function () {
   'use strict';
@@ -12,7 +12,7 @@
     { v: 5, label: 'Strongly agree', short: 'Strongly\nagree' },
   ];
   const PER_PAGE = 5;
-  const STORE_KEY = 'founder-precana.v1';
+  const STORE_KEY = 'cofounder-compat.v1';
   const app = document.getElementById('app');
 
   // ---------- state ----------
@@ -139,8 +139,8 @@
       <section class="hero">
         ${banner}
         <p class="eyebrow">Before you commit to building together</p>
-        <h1>Founder Pre-Cana</h1>
-        <p class="lede">A 30-minute compatibility check for prospective cofounders. Inspired by Pre-Cana — the preparation couples complete before marriage — it surfaces the expectations that most often break founding teams, while there’s still time to talk them through.</p>
+        <h1>Cofounder Compatibility Calculator</h1>
+        <p class="lede">A 30-minute compatibility check for prospective cofounders. It surfaces the expectations that most often break founding teams, while there’s still time to talk them through.</p>
         <div class="cta-row">${cta}</div>
         <p class="fine">60 statements · 12 domains · about 20–30 minutes each · no account needed</p>
       </section>
@@ -552,7 +552,7 @@
     const blob = new Blob(['﻿' + csv], { type: 'text/csv;charset=utf-8' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = `founder-precana-${(nameA + '-' + nameB).toLowerCase().replace(/[^a-z0-9]+/g, '-')}.csv`;
+    a.download = `cofounder-compatibility-${(nameA + '-' + nameB).toLowerCase().replace(/[^a-z0-9]+/g, '-')}.csv`;
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 1000);
   }

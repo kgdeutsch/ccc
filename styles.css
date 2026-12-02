@@ -89,7 +89,9 @@ a { color: var(--accent); }
 .rings circle:first-child { stroke: var(--accent); }
 .rings circle:last-child { stroke: var(--gold); }
 .topnav { display: flex; gap: 4px; }
-.brand span, .topnav a { white-space: nowrap; }
+.topnav a { white-space: nowrap; }
+.brand { min-width: 0; line-height: 1.15; }
+.brand .rings { flex: none; }
 .topnav a { text-decoration: none; color: var(--ink-2); padding: 6px 10px; border-radius: 8px; font-size: .92rem; }
 .topnav a:hover { background: var(--surface-2); color: var(--ink); }
 
